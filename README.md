@@ -6,17 +6,16 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 100 | 70 | 26 | 4 |
+| 101 | 70 | 27 | 4 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 15 days | 66 |
+| 1 days | 15 days | 67 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-10-11 | 1 |
 | 2026-10-13 | 2 |
 | 2026-10-14 | 1 |
 | 2026-10-16 | 1 |
@@ -30,6 +29,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | 2026-11-03 | 1 |
 | 2026-11-05 | 1 |
 | 2026-11-22 | 1 |
+| 2026-12-01 | 1 |
 
 ## Top Tags
 
@@ -37,14 +37,14 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | --- | ---: | ---: |
 | Array | 49 | 49% |
 | String | 36 | 36% |
-| Math | 24 | 24% |
+| Math | 25 | 25% |
 | Hash Table | 18 | 18% |
 | Sorting | 16 | 16% |
 | Two Pointers | 15 | 15% |
 | Greedy | 14 | 14% |
 | Bracket Sequences | 10 | 10% |
+| Binary Search | 9 | 9% |
 | Bit Manipulation | 9 | 9% |
-| Stack | 9 | 9% |
 
 ## Topics
 
@@ -53,13 +53,14 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [Array](Topics/array/) | 49 |
 | [Backtracking](Topics/backtracking/) | 2 |
 | [Binary Indexed Tree](Topics/binary-indexed-tree/) | 1 |
-| [Binary Search](Topics/binary-search/) | 8 |
+| [Binary Search](Topics/binary-search/) | 9 |
 | [Binary Tree](Topics/binary-tree/) | 0 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 9 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
 | [Boyer–Moore String-Search Algorithm](Topics/boyer-moore-string-search-algorithm/) | 1 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 10 |
 | [Breadth-First Search](Topics/breadth-first-search/) | 1 |
+| [Combinatorics](Topics/combinatorics/) | 1 |
 | [Counting](Topics/counting/) | 4 |
 | [Counting Sort](Topics/counting-sort/) | 2 |
 | [Data Structures](Topics/data-structures/) | 0 |
@@ -67,18 +68,22 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [Divide and Conquer](Topics/divide-and-conquer/) | 3 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 8 |
 | [Enumeration](Topics/enumeration/) | 1 |
+| [Euclidean Algorithm](Topics/euclidean-algorithm/) | 1 |
 | [Graph](Topics/graph/) | 0 |
+| [Greatest Common Divisor](Topics/greatest-common-divisor/) | 1 |
 | [Greedy](Topics/greedy/) | 14 |
 | [Hash Table](Topics/hash-table/) | 18 |
 | [Heap](Topics/heap/) | 0 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 2 |
+| [Inclusion-Exclusion Principle](Topics/inclusion-exclusion-principle/) | 1 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
+| [Least Common Multiple](Topics/least-common-multiple/) | 1 |
 | [Linked List](Topics/linked-list/) | 5 |
-| [Math](Topics/math/) | 24 |
+| [Math](Topics/math/) | 25 |
 | [Matrix](Topics/matrix/) | 2 |
 | [Memoization](Topics/memoization/) | 1 |
 | [Newton's Method](Topics/newtons-method/) | 1 |
-| [Number Theory](Topics/number-theory/) | 1 |
+| [Number Theory](Topics/number-theory/) | 2 |
 | [Prefix Sum](Topics/prefix-sum/) | 2 |
 | [Queue](Topics/queue/) | 1 |
 | [Randomized](Topics/randomized/) | 1 |
