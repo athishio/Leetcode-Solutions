@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-11-11T04:50:29.952Z",
+  "updatedAt": "2026-12-01T13:43:34.659Z",
   "problems": [
     {
       "frontendId": "35",
@@ -104,6 +104,26 @@
           "path": "0350-intersection-of-two-arrays-ii/0350-intersection-of-two-arrays-ii.py",
           "sha": "5cd8f7a139c75c2e11db1ace3537445d8bfcc6e0",
           "lastSyncedAt": "2026-09-29T07:22:13.097Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1201",
+      "title": "Ugly Number III",
+      "slug": "ugly-number-iii",
+      "problemName": "1201-ugly-number-iii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/ugly-number-iii/",
+      "folderPath": "1201-ugly-number-iii/",
+      "readmePath": "1201-ugly-number-iii/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1201-ugly-number-iii.py",
+          "path": "1201-ugly-number-iii/1201-ugly-number-iii.py",
+          "sha": "29dd02c06487afdb463bacf05c42e822ebca514c",
+          "lastSyncedAt": "2026-12-01T13:43:34.659Z"
         }
       ]
     },
