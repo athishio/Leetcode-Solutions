@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "eulerian-circuit",
+    "name": "Eulerian Circuit",
+    "tagId": "61074"
+  },
+  "updatedAt": "2026-12-06T13:27:23.375Z",
+  "problems": [
+    {
+      "frontendId": "2097",
+      "title": "Valid Arrangement of Pairs",
+      "slug": "valid-arrangement-of-pairs",
+      "problemName": "2097-valid-arrangement-of-pairs",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/valid-arrangement-of-pairs/",
+      "folderPath": "2097-valid-arrangement-of-pairs/",
+      "readmePath": "2097-valid-arrangement-of-pairs/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "2097-valid-arrangement-of-pairs.py",
+          "path": "2097-valid-arrangement-of-pairs/2097-valid-arrangement-of-pairs.py",
+          "sha": "797b7c472f9d50368c717c60945788e31e6baa6b",
+          "lastSyncedAt": "2026-12-06T13:27:23.375Z"
+        }
+      ]
+    }
+  ]
+}
