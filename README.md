@@ -6,17 +6,16 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 101 | 70 | 27 | 4 |
+| 102 | 70 | 27 | 5 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 15 days | 67 |
+| 1 days | 15 days | 68 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-10-13 | 2 |
 | 2026-10-14 | 1 |
 | 2026-10-16 | 1 |
 | 2026-10-17 | 1 |
@@ -30,13 +29,14 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | 2026-11-05 | 1 |
 | 2026-11-22 | 1 |
 | 2026-12-01 | 1 |
+| 2026-12-06 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 49 | 49% |
-| String | 36 | 36% |
+| Array | 50 | 49% |
+| String | 36 | 35% |
 | Math | 25 | 25% |
 | Hash Table | 18 | 18% |
 | Sorting | 16 | 16% |
@@ -50,7 +50,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 49 |
+| [Array](Topics/array/) | 50 |
 | [Backtracking](Topics/backtracking/) | 2 |
 | [Binary Indexed Tree](Topics/binary-indexed-tree/) | 1 |
 | [Binary Search](Topics/binary-search/) | 9 |
@@ -64,12 +64,15 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [Counting](Topics/counting/) | 4 |
 | [Counting Sort](Topics/counting-sort/) | 2 |
 | [Data Structures](Topics/data-structures/) | 0 |
+| [Depth-First Search](Topics/depth-first-search/) | 1 |
 | [Design](Topics/design/) | 1 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 3 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 8 |
 | [Enumeration](Topics/enumeration/) | 1 |
 | [Euclidean Algorithm](Topics/euclidean-algorithm/) | 1 |
-| [Graph](Topics/graph/) | 0 |
+| [Eulerian Circuit](Topics/eulerian-circuit/) | 1 |
+| [Eulerian Path](Topics/eulerian-path/) | 1 |
+| [Graph Theory](Topics/graph/) | 1 |
 | [Greatest Common Divisor](Topics/greatest-common-divisor/) | 1 |
 | [Greedy](Topics/greedy/) | 14 |
 | [Hash Table](Topics/hash-table/) | 18 |
@@ -89,6 +92,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [Randomized](Topics/randomized/) | 1 |
 | [Recursion](Topics/recursion/) | 7 |
 | [Segment Tree](Topics/segment-tree/) | 1 |
+| [Semi-Eulerian Graph](Topics/semi-eulerian-graph/) | 1 |
 | [Simulation](Topics/simulation/) | 6 |
 | [Sliding Window](Topics/sliding-window/) | 1 |
 | [Sorting](Topics/sorting/) | 16 |
