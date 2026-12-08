@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-06T13:27:23.375Z",
+  "updatedAt": "2026-12-08T16:07:15.244Z",
   "problems": [
     {
       "frontendId": "1",
@@ -824,6 +824,26 @@
           "path": "2114-maximum-number-of-words-found-in-sentences/2114-maximum-number-of-words-found-in-sentences.py",
           "sha": "653a85896590ee374da798d66c7bb2f78fa793af",
           "lastSyncedAt": "2026-09-29T07:24:23.334Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2256",
+      "title": "Minimum Average Difference",
+      "slug": "minimum-average-difference",
+      "problemName": "2256-minimum-average-difference",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-average-difference/",
+      "folderPath": "2256-minimum-average-difference/",
+      "readmePath": "2256-minimum-average-difference/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "2256-minimum-average-difference.py",
+          "path": "2256-minimum-average-difference/2256-minimum-average-difference.py",
+          "sha": "f3240d8b405868b5b0f7da256d37388ce54daf46",
+          "lastSyncedAt": "2026-12-08T16:07:15.244Z"
         }
       ]
     },
