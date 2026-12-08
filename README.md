@@ -6,17 +6,16 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 102 | 70 | 27 | 5 |
+| 103 | 70 | 28 | 5 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 15 days | 68 |
+| 1 days | 15 days | 69 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-10-14 | 1 |
 | 2026-10-16 | 1 |
 | 2026-10-17 | 1 |
 | 2026-10-18 | 1 |
@@ -30,15 +29,16 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | 2026-11-22 | 1 |
 | 2026-12-01 | 1 |
 | 2026-12-06 | 1 |
+| 2026-12-08 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 50 | 49% |
+| Array | 51 | 50% |
 | String | 36 | 35% |
-| Math | 25 | 25% |
-| Hash Table | 18 | 18% |
+| Math | 25 | 24% |
+| Hash Table | 18 | 17% |
 | Sorting | 16 | 16% |
 | Two Pointers | 15 | 15% |
 | Greedy | 14 | 14% |
@@ -50,7 +50,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 50 |
+| [Array](Topics/array/) | 51 |
 | [Backtracking](Topics/backtracking/) | 2 |
 | [Binary Indexed Tree](Topics/binary-indexed-tree/) | 1 |
 | [Binary Search](Topics/binary-search/) | 9 |
@@ -87,7 +87,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [Memoization](Topics/memoization/) | 1 |
 | [Newton's Method](Topics/newtons-method/) | 1 |
 | [Number Theory](Topics/number-theory/) | 2 |
-| [Prefix Sum](Topics/prefix-sum/) | 2 |
+| [Prefix Sum](Topics/prefix-sum/) | 3 |
 | [Queue](Topics/queue/) | 1 |
 | [Randomized](Topics/randomized/) | 1 |
 | [Recursion](Topics/recursion/) | 7 |
