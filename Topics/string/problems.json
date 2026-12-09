@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-11-22T05:51:56.709Z",
+  "updatedAt": "2026-12-09T13:13:19.535Z",
   "problems": [
     {
       "frontendId": "6",
@@ -644,6 +644,26 @@
           "path": "2124-check-if-all-as-appears-before-all-bs/2124-check-if-all-as-appears-before-all-bs.py",
           "sha": "5812e02417530323361c448bcf4010d72f61cf5e",
           "lastSyncedAt": "2026-11-22T05:51:56.709Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2301",
+      "title": "Match Substring After Replacement",
+      "slug": "match-substring-after-replacement",
+      "problemName": "2301-match-substring-after-replacement",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/match-substring-after-replacement/",
+      "folderPath": "2301-match-substring-after-replacement/",
+      "readmePath": "2301-match-substring-after-replacement/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "2301-match-substring-after-replacement.py",
+          "path": "2301-match-substring-after-replacement/2301-match-substring-after-replacement.py",
+          "sha": "dc0f727b771135f4e279a221090ae0967978d1ca",
+          "lastSyncedAt": "2026-12-09T13:13:19.535Z"
         }
       ]
     },
