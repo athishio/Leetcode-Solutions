@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-11-11T04:50:29.952Z",
+  "updatedAt": "2026-12-11T16:58:41.147Z",
   "problems": [
     {
       "frontendId": "15",
@@ -304,6 +304,26 @@
           "path": "1385-find-the-distance-value-between-two-arrays/1385-find-the-distance-value-between-two-arrays.py",
           "sha": "ddd031ab7228028246ce50764172b236ea9f69ad",
           "lastSyncedAt": "2026-11-11T04:50:29.952Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3983",
+      "title": "Subsequence After One Replacement",
+      "slug": "subsequence-after-one-replacement",
+      "problemName": "3983-subsequence-after-one-replacement",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/subsequence-after-one-replacement/",
+      "folderPath": "3983-subsequence-after-one-replacement/",
+      "readmePath": "3983-subsequence-after-one-replacement/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "3983-subsequence-after-one-replacement.py",
+          "path": "3983-subsequence-after-one-replacement/3983-subsequence-after-one-replacement.py",
+          "sha": "76de3882687522fc00833bd34b08e6abdc9e4bdc",
+          "lastSyncedAt": "2026-12-11T16:58:41.147Z"
         }
       ]
     }
