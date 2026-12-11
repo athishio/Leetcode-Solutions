@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-09T13:13:19.535Z",
+  "updatedAt": "2026-12-11T16:58:41.147Z",
   "problems": [
     {
       "frontendId": "6",
@@ -724,6 +724,26 @@
           "path": "3863-minimum-operations-to-sort-a-string/3863-minimum-operations-to-sort-a-string.py",
           "sha": "4d881fd368e39ae7e5a3fe17760a196ff5462903",
           "lastSyncedAt": "2026-10-21T05:00:09.379Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3983",
+      "title": "Subsequence After One Replacement",
+      "slug": "subsequence-after-one-replacement",
+      "problemName": "3983-subsequence-after-one-replacement",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/subsequence-after-one-replacement/",
+      "folderPath": "3983-subsequence-after-one-replacement/",
+      "readmePath": "3983-subsequence-after-one-replacement/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "3983-subsequence-after-one-replacement.py",
+          "path": "3983-subsequence-after-one-replacement/3983-subsequence-after-one-replacement.py",
+          "sha": "76de3882687522fc00833bd34b08e6abdc9e4bdc",
+          "lastSyncedAt": "2026-12-11T16:58:41.147Z"
         }
       ]
     }
