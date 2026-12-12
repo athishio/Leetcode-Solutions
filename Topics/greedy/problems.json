@@ -5,7 +5,7 @@
     "name": "Greedy",
     "tagId": "17"
   },
-  "updatedAt": "2026-12-12T13:05:06.215Z",
+  "updatedAt": "2026-12-12T13:41:32.706Z",
   "problems": [
     {
       "frontendId": "45",
@@ -204,6 +204,26 @@
           "path": "1541-minimum-insertions-to-balance-a-parentheses-string/1541-minimum-insertions-to-balance-a-parentheses-string.py",
           "sha": "43fcfd1de0d5ecda6653119516a03f20ad29b5bd",
           "lastSyncedAt": "2026-10-16T13:07:16.458Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2086",
+      "title": "Minimum Number of Food Buckets to Feed the Hamsters",
+      "slug": "minimum-number-of-food-buckets-to-feed-the-hamsters",
+      "problemName": "2086-minimum-number-of-food-buckets-to-feed-the-hamsters",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/",
+      "folderPath": "2086-minimum-number-of-food-buckets-to-feed-the-hamsters/",
+      "readmePath": "2086-minimum-number-of-food-buckets-to-feed-the-hamsters/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "2086-minimum-number-of-food-buckets-to-feed-the-hamsters.py",
+          "path": "2086-minimum-number-of-food-buckets-to-feed-the-hamsters/2086-minimum-number-of-food-buckets-to-feed-the-hamsters.py",
+          "sha": "7f7bb4268a9d804e6acb4ed3688b1f28a7bd394f",
+          "lastSyncedAt": "2026-12-12T13:41:32.706Z"
         }
       ]
     },
