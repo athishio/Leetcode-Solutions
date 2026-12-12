@@ -6,7 +6,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 107 | 70 | 31 | 6 |
+| 108 | 70 | 32 | 6 |
 
 ## Activity
 
@@ -29,19 +29,19 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | 2026-12-09 | 1 |
 | 2026-12-10 | 1 |
 | 2026-12-11 | 1 |
-| 2026-12-12 | 1 |
+| 2026-12-12 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
 | Array | 54 | 50% |
-| String | 38 | 36% |
+| String | 39 | 36% |
 | Math | 26 | 24% |
 | Hash Table | 20 | 19% |
 | Sorting | 17 | 16% |
+| Greedy | 16 | 15% |
 | Two Pointers | 16 | 15% |
-| Greedy | 15 | 14% |
 | Bracket Sequences | 10 | 9% |
 | Binary Search | 9 | 8% |
 | Bit Manipulation | 9 | 8% |
@@ -67,14 +67,14 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [Depth-First Search](Topics/depth-first-search/) | 1 |
 | [Design](Topics/design/) | 1 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 3 |
-| [Dynamic Programming](Topics/dynamic-programming/) | 8 |
+| [Dynamic Programming](Topics/dynamic-programming/) | 9 |
 | [Enumeration](Topics/enumeration/) | 1 |
 | [Euclidean Algorithm](Topics/euclidean-algorithm/) | 1 |
 | [Eulerian Circuit](Topics/eulerian-circuit/) | 1 |
 | [Eulerian Path](Topics/eulerian-path/) | 1 |
 | [Graph Theory](Topics/graph/) | 1 |
 | [Greatest Common Divisor](Topics/greatest-common-divisor/) | 1 |
-| [Greedy](Topics/greedy/) | 15 |
+| [Greedy](Topics/greedy/) | 16 |
 | [Hash Table](Topics/hash-table/) | 20 |
 | [Heap](Topics/heap/) | 0 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 2 |
@@ -97,7 +97,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [Sliding Window](Topics/sliding-window/) | 1 |
 | [Sorting](Topics/sorting/) | 17 |
 | [Stack](Topics/stack/) | 9 |
-| [String](Topics/string/) | 37 |
+| [String](Topics/string/) | 38 |
 | [String Matching](Topics/string-matching/) | 2 |
 | [Trie](Topics/trie/) | 1 |
 | [Two Pointers](Topics/two-pointers/) | 16 |
