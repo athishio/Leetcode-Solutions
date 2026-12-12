@@ -6,19 +6,16 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 104 | 70 | 28 | 6 |
+| 107 | 70 | 31 | 6 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 2 days | 15 days | 70 |
+| 5 days | 15 days | 73 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-10-17 | 1 |
-| 2026-10-18 | 1 |
-| 2026-10-19 | 1 |
 | 2026-10-20 | 1 |
 | 2026-10-21 | 1 |
 | 2026-10-22 | 1 |
@@ -30,27 +27,30 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | 2026-12-06 | 1 |
 | 2026-12-08 | 1 |
 | 2026-12-09 | 1 |
+| 2026-12-10 | 1 |
+| 2026-12-11 | 1 |
+| 2026-12-12 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 52 | 50% |
-| String | 37 | 36% |
-| Math | 25 | 24% |
-| Hash Table | 19 | 18% |
-| Sorting | 16 | 15% |
-| Two Pointers | 15 | 14% |
-| Greedy | 14 | 13% |
-| Bracket Sequences | 10 | 10% |
-| Binary Search | 9 | 9% |
-| Bit Manipulation | 9 | 9% |
+| Array | 54 | 50% |
+| String | 38 | 36% |
+| Math | 26 | 24% |
+| Hash Table | 20 | 19% |
+| Sorting | 17 | 16% |
+| Two Pointers | 16 | 15% |
+| Greedy | 15 | 14% |
+| Bracket Sequences | 10 | 9% |
+| Binary Search | 9 | 8% |
+| Bit Manipulation | 9 | 8% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 52 |
+| [Array](Topics/array/) | 54 |
 | [Backtracking](Topics/backtracking/) | 2 |
 | [Binary Indexed Tree](Topics/binary-indexed-tree/) | 1 |
 | [Binary Search](Topics/binary-search/) | 9 |
@@ -74,15 +74,15 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [Eulerian Path](Topics/eulerian-path/) | 1 |
 | [Graph Theory](Topics/graph/) | 1 |
 | [Greatest Common Divisor](Topics/greatest-common-divisor/) | 1 |
-| [Greedy](Topics/greedy/) | 14 |
-| [Hash Table](Topics/hash-table/) | 19 |
+| [Greedy](Topics/greedy/) | 15 |
+| [Hash Table](Topics/hash-table/) | 20 |
 | [Heap](Topics/heap/) | 0 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 2 |
 | [Inclusion-Exclusion Principle](Topics/inclusion-exclusion-principle/) | 1 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
 | [Least Common Multiple](Topics/least-common-multiple/) | 1 |
 | [Linked List](Topics/linked-list/) | 5 |
-| [Math](Topics/math/) | 25 |
+| [Math](Topics/math/) | 26 |
 | [Matrix](Topics/matrix/) | 2 |
 | [Memoization](Topics/memoization/) | 1 |
 | [Newton's Method](Topics/newtons-method/) | 1 |
@@ -93,13 +93,13 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [Recursion](Topics/recursion/) | 7 |
 | [Segment Tree](Topics/segment-tree/) | 1 |
 | [Semi-Eulerian Graph](Topics/semi-eulerian-graph/) | 1 |
-| [Simulation](Topics/simulation/) | 6 |
+| [Simulation](Topics/simulation/) | 7 |
 | [Sliding Window](Topics/sliding-window/) | 1 |
-| [Sorting](Topics/sorting/) | 16 |
+| [Sorting](Topics/sorting/) | 17 |
 | [Stack](Topics/stack/) | 9 |
-| [String](Topics/string/) | 36 |
+| [String](Topics/string/) | 37 |
 | [String Matching](Topics/string-matching/) | 2 |
 | [Trie](Topics/trie/) | 1 |
-| [Two Pointers](Topics/two-pointers/) | 15 |
+| [Two Pointers](Topics/two-pointers/) | 16 |
 | [Z Algorithm](Topics/z-algorithm/) | 1 |
 <!---LeetHub Summary End-->
