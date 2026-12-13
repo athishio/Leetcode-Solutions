@@ -6,17 +6,16 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 108 | 70 | 32 | 6 |
+| 109 | 71 | 32 | 6 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 5 days | 15 days | 73 |
+| 6 days | 15 days | 74 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-10-20 | 1 |
 | 2026-10-21 | 1 |
 | 2026-10-22 | 1 |
 | 2026-10-27 | 1 |
@@ -30,15 +29,16 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | 2026-12-10 | 1 |
 | 2026-12-11 | 1 |
 | 2026-12-12 | 2 |
+| 2026-12-13 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
 | Array | 54 | 50% |
-| String | 39 | 36% |
+| String | 40 | 37% |
 | Math | 26 | 24% |
-| Hash Table | 20 | 19% |
+| Hash Table | 20 | 18% |
 | Sorting | 17 | 16% |
 | Greedy | 16 | 15% |
 | Two Pointers | 16 | 15% |
@@ -97,7 +97,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [Sliding Window](Topics/sliding-window/) | 1 |
 | [Sorting](Topics/sorting/) | 17 |
 | [Stack](Topics/stack/) | 9 |
-| [String](Topics/string/) | 38 |
+| [String](Topics/string/) | 39 |
 | [String Matching](Topics/string-matching/) | 2 |
 | [Trie](Topics/trie/) | 1 |
 | [Two Pointers](Topics/two-pointers/) | 16 |
