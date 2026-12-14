@@ -2,9 +2,10 @@
   "version": 1,
   "topic": {
     "slug": "matrix",
-    "name": "Matrix"
+    "name": "Matrix",
+    "tagId": "61053"
   },
-  "updatedAt": "2026-09-29T07:24:53.100Z",
+  "updatedAt": "2026-12-14T16:12:43.587Z",
   "problems": [
     {
       "frontendId": "74",
@@ -43,6 +44,26 @@
           "path": "1672-richest-customer-wealth/1672-richest-customer-wealth.py",
           "sha": "2d2dbd25c60ae7771f60f368772b39cc156509c5",
           "lastSyncedAt": "2026-09-29T07:24:53.100Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2088",
+      "title": "Count Fertile Pyramids in a Land",
+      "slug": "count-fertile-pyramids-in-a-land",
+      "problemName": "2088-count-fertile-pyramids-in-a-land",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/count-fertile-pyramids-in-a-land/",
+      "folderPath": "2088-count-fertile-pyramids-in-a-land/",
+      "readmePath": "2088-count-fertile-pyramids-in-a-land/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "2088-count-fertile-pyramids-in-a-land.py",
+          "path": "2088-count-fertile-pyramids-in-a-land/2088-count-fertile-pyramids-in-a-land.py",
+          "sha": "2062df5611a1e48e2bb8ab9c4f4e43302ec00da6",
+          "lastSyncedAt": "2026-12-14T16:12:43.587Z"
         }
       ]
     }
