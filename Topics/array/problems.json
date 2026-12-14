@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-12T13:05:06.215Z",
+  "updatedAt": "2026-12-14T16:12:43.587Z",
   "problems": [
     {
       "frontendId": "1",
@@ -764,6 +764,26 @@
           "path": "2011-final-value-of-variable-after-performing-operations/2011-final-value-of-variable-after-performing-operations.py",
           "sha": "04d125f6c26209d86a6dc60f848e841d438063e1",
           "lastSyncedAt": "2026-09-29T07:24:30.278Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2088",
+      "title": "Count Fertile Pyramids in a Land",
+      "slug": "count-fertile-pyramids-in-a-land",
+      "problemName": "2088-count-fertile-pyramids-in-a-land",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/count-fertile-pyramids-in-a-land/",
+      "folderPath": "2088-count-fertile-pyramids-in-a-land/",
+      "readmePath": "2088-count-fertile-pyramids-in-a-land/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "2088-count-fertile-pyramids-in-a-land.py",
+          "path": "2088-count-fertile-pyramids-in-a-land/2088-count-fertile-pyramids-in-a-land.py",
+          "sha": "2062df5611a1e48e2bb8ab9c4f4e43302ec00da6",
+          "lastSyncedAt": "2026-12-14T16:12:43.587Z"
         }
       ]
     },
